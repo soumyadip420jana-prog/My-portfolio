@@ -341,6 +341,30 @@ footer{border-top:1px solid var(--border);padding:40px 5%;display:flex;justify-c
 .reveal-scale{opacity:0;transform:scale(0.88);transition:opacity 0.6s ease,transform 0.6s ease}
 .reveal-scale.visible{opacity:1;transform:scale(1)}
 
+/* ═══ SMALL HOVER EFFECTS ═══ */
+@media(hover:hover){
+  .nav-links a,.btn-primary,.btn-outline,.lc-badge,.social-btn,.social-card,
+  .project-card,.project-link,.skill-card,.stat-box,.contact-item,.edu-tags span,
+  .contact-badges span,.send-btn,#back-top,.mobile-menu a{transition:transform .2s ease,color .2s ease,border-color .2s ease,background .2s ease}
+
+  .nav-links a:hover{color:var(--text)}
+  .mobile-menu a:hover{color:var(--accent)}
+  .btn-primary:hover{transform:translateY(-2px);background:#33f7de}
+  .btn-outline:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent)}
+  .lc-badge:hover{transform:translateY(-2px);background:rgba(255,161,22,0.15)}
+  .social-btn:hover{transform:translateX(-3px);border-color:var(--accent);color:var(--accent)}
+  .social-card:hover{transform:translateY(-2px);border-color:rgba(0,245,212,0.4)}
+  .project-card:hover{transform:translateY(-4px);border-color:rgba(0,245,212,0.35)}
+  .project-link:hover{text-decoration:underline}
+  .skill-card:hover{transform:translateY(-3px);border-color:rgba(0,245,212,0.4)}
+  .stat-box:hover{transform:translateY(-2px);border-color:rgba(0,245,212,0.4)}
+  .contact-item:hover{transform:translateX(3px);border-color:rgba(0,245,212,0.3)}
+  .edu-tags span:hover,.contact-badges span:hover{border-color:var(--accent);color:var(--accent)}
+  .send-btn:hover{background:var(--accent);color:#000}
+  #back-top:hover{background:var(--accent);color:#000}
+  .contact-item-body a:hover{color:var(--accent)}
+}
+
 /* ═══ RESPONSIVE MEDIA QUERIES ═══ */
 @media(max-width:1200px){
   .hero-image-wrap{right:4%}
